@@ -8,9 +8,6 @@ Il meteo viene preso da un servizio gratuito chiamato OpenWeather che tramite XM
 ##Documentazione utente:
 L'utente scrive l'indirizzo di una città e in console vedrà il meteo della città in cui esso si trova.
 
-##Grafica:
-Non ancora sviluppata.
-
 ##Link utili:
 http://openweathermap.org/current
 https://developers.google.com/maps/documentation/geocoding/intro
